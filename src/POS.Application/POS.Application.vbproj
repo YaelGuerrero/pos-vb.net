@@ -1,0 +1,12 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\POS.Domain\POS.Domain.vbproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <RootNamespace>POS.Application</RootNamespace>
+    <TargetFramework>net9.0</TargetFramework>
+  </PropertyGroup>
+
+</Project>

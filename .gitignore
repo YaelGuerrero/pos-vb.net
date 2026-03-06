@@ -1,0 +1,19 @@
+# Build artifacts
+bin/
+obj/
+
+# IDE files
+.vs/
+*.user
+*.suo
+
+# Logs / diagnostics
+*.binlog
+*.log
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Local secrets
+src/POS.Desktop.WinForms/appsettings.json
